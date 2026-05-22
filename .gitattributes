@@ -1,0 +1,4 @@
+# Help GitHub Linguist classify infrastructure files clearly.
+backend/Dockerfile linguist-language=Dockerfile linguist-detectable=true
+frontend/Dockerfile linguist-language=Dockerfile linguist-detectable=true
+docker-compose.yml linguist-detectable=true
